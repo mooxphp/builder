@@ -19,7 +19,7 @@
         }
     ],
     "require": {
-        "moox/core": "5.3.0"
+        "moox/core": "5.3.1"
     },
     "autoload": {
         "psr-4": {
@@ -64,7 +64,7 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require-dev": {
-        "moox/devtools": "5.3.0",
+        "moox/devtools": "5.3.1",
         "pestphp/pest": "^4.7",
         "pestphp/pest-plugin-livewire": "^4.0"
     },
